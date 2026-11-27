@@ -29,6 +29,7 @@
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sloksharma05/leetcode-solution/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/sloksharma05/leetcode-solution/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/sloksharma05/leetcode-solution/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/sloksharma05/leetcode-solution/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -121,6 +122,7 @@
 | [3665-twisted-mirror-path-count](https://github.com/sloksharma05/leetcode-solution/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/sloksharma05/leetcode-solution/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sloksharma05/leetcode-solution/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/sloksharma05/leetcode-solution/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -223,4 +225,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sloksharma05/leetcode-solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/sloksharma05/leetcode-solution/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 <!---LeetCode Topics End-->
