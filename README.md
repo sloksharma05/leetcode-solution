@@ -9,6 +9,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sloksharma05/leetcode-solution/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/sloksharma05/leetcode-solution/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/sloksharma05/leetcode-solution/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/sloksharma05/leetcode-solution/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sloksharma05/leetcode-solution/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sloksharma05/leetcode-solution/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sloksharma05/leetcode-solution/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
@@ -35,6 +36,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/sloksharma05/leetcode-solution/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sloksharma05/leetcode-solution/tree/master/0003-longest-substring-without-repeating-characters) |Medium|
+| [1357-apply-discount-every-n-orders](https://github.com/sloksharma05/leetcode-solution/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/sloksharma05/leetcode-solution/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/sloksharma05/leetcode-solution/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 ## Linked List
@@ -226,4 +228,8 @@
 | ------- | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sloksharma05/leetcode-solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sloksharma05/leetcode-solution/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/sloksharma05/leetcode-solution/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 <!---LeetCode Topics End-->
