@@ -14,6 +14,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sloksharma05/leetcode-solution/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sloksharma05/leetcode-solution/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/sloksharma05/leetcode-solution/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sloksharma05/leetcode-solution/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sloksharma05/leetcode-solution/tree/main/2089-find-target-indices-after-sorting-array/) | Easy|
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sloksharma05/leetcode-solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/sloksharma05/leetcode-solution/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -120,6 +121,7 @@
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sloksharma05/leetcode-solution/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sloksharma05/leetcode-solution/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sloksharma05/leetcode-solution/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/sloksharma05/leetcode-solution/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/sloksharma05/leetcode-solution/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/sloksharma05/leetcode-solution/tree/main/3693-climbing-stairs-ii/) | Medium |
@@ -153,6 +155,7 @@
 | ------- | ------- |
 | [1254-number-of-closed-islands](https://github.com/sloksharma05/leetcode-solution/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/sloksharma05/leetcode-solution/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sloksharma05/leetcode-solution/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sloksharma05/leetcode-solution/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/sloksharma05/leetcode-solution/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sloksharma05/leetcode-solution/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
